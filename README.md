@@ -1,0 +1,2 @@
+# AI-Stack-New-Online-Batch-Global-Corporate-Training
+🚀 #AIStack Online #NewBatch Starting Soon Enroll Now ! Learn the most in-demand technologies from industry expert Mr. Arpan Ghosh and gain hands-on skills in: ✅ Python Programming ✅ Generative AI ✅ LLMs &amp; Prompt Engineering ✅ LangChain ✅ Agentic AI ✅ AI Projects &amp; Real-World Use Cases 🌍 Online &amp; Corporate Training 📞 Call/WhatsApp: +91 7032290546
